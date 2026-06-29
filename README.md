@@ -151,15 +151,15 @@ Abre [http://localhost:8501](http://localhost:8501)
 
 ---
 
-## Deploy en OCI
+## Deploy en la nube
 
-La aplicación está desplegada en una instancia **Oracle Cloud Infrastructure (OCI) Compute** con Ubuntu 22.04.
+La aplicación está desplegada en **Railway** con deploy automático desde GitHub.
 
-**URL pública:** `http://<IP-OCI>:8501`
+> **Nota:** Se intentó desplegar en Oracle Cloud Infrastructure (OCI Compute) tal como sugiere el challenge, pero el Free Tier no tenía capacidad disponible en ninguna VM (shapes `VM.Standard.E2.1.Micro` y `VM.Standard.A1.Flex`) en la región asignada — AD-1 estaba saturado. Como alternativa se utilizó Railway, que cumple el mismo propósito: aplicación corriendo en la nube y accesible públicamente.
 
-*(Captura de pantalla del deploy en OCI adjunta a continuación)*
+**URL pública:** https://web-production-60296f.up.railway.app/
 
-<!-- TODO: añadir screenshot o URL real después del deploy -->
+![App desplegada en Railway](src/assets/deployed.png)
 
 ---
 
